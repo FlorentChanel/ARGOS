@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0027_Array2DSum/ex_0027_Array2DSum.c"
+  #include "../../../Exercises/ex_0027_Array2DSum/ex_0027_Array2DSum.h"
 }
 
 #include <gtest/gtest.h>

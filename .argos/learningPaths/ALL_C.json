@@ -109,6 +109,41 @@
         "ex_0190_ReverseInplacePtr",
         "ex_0192_ArraySlice"
       ]
+    },
+    {
+      "name": "Sizeof operator",
+      "pointsToComplete": 2,
+      "exercises": [
+        "ex_0288_SizeOfType",
+        "ex_0289_BytesNeeded"
+      ]
+    },
+    {
+      "name": "Dynamic allocation",
+      "pointsToComplete": 8,
+      "exercises": [
+        "ex_0197_AllocFreeSafe",
+        "ex_0198_AllocMatrixRuntime",
+        "ex_0200_DynamicVector",
+        "ex_0201_ReadNValues",
+        "ex_0290_MakeArray",
+        "ex_0292_DuplicateString"
+      ]
+    },
+    {
+      "name": "2d dynamic allocation",
+      "pointsToComplete": 2,
+      "exercises": [
+        "ex_0207_Alloc2dGrid"
+      ]
+    },
+    {
+      "name": "Arrays of pointers",
+      "pointsToComplete": 3,
+      "exercises": [
+        "ex_0291_WeekDayLetter",
+        "ex_0293_ReverseSentences"
+      ]
     }
   ]
 }

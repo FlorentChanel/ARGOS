@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0110_Minmax/ex_0110_Minmax.c"
+  #include "../../../Exercises/ex_0110_Minmax/ex_0110_Minmax.h"
 }
 
 #include <gtest/gtest.h>

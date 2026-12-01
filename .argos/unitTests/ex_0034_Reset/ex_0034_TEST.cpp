@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0034_Reset/ex_0034_Reset.c"
+  #include "../../../Exercises/ex_0034_Reset/ex_0034_Reset.h"
 }
 
 #include <gtest/gtest.h>

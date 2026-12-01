@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0015_DaysInMonth/ex_0015_DaysInMonth.c"
+  #include "../../../Exercises/ex_0015_DaysInMonth/ex_0015_DaysInMonth.h"
 }
 
 #include <gtest/gtest.h>

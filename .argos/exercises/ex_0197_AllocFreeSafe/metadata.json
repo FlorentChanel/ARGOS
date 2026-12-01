@@ -1,0 +1,10 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Alloc Free Safe",
+  "description": "Write a function that frees the dynamic array held by a pointer, then allocates a new zero-filled array of the given size or sets the pointer to NULL.",
+  "difficulty": "easy",
+  "language": "c",
+  "skills": [
+    "dynamic_allocation"
+  ]
+}

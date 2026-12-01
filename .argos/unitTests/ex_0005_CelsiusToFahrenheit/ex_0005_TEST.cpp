@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0005_CelsiusToFahrenheit/ex_0005_CelsiusToFahrenheit.c"
+  #include "../../../Exercises/ex_0005_CelsiusToFahrenheit/ex_0005_CelsiusToFahrenheit.h"
 }
 
 #include <gtest/gtest.h>

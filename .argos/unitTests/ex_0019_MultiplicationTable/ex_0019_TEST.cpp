@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0019_MultiplicationTable/ex_0019_MultiplicationTable.c"
+  #include "../../../Exercises/ex_0019_MultiplicationTable/ex_0019_MultiplicationTable.h"
 }
 
 #include <gtest/gtest.h>

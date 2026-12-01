@@ -1,0 +1,11 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Size Of Type",
+  "description": "Write a function that returns the size in bytes of a number of values of a type given by its name, using strcmp and sizeof.",
+  "difficulty": "easy",
+  "language": "c",
+  "skills": [
+    "sizeof",
+    "strings"
+  ]
+}

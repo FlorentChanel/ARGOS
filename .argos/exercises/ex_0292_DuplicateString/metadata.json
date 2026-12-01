@@ -1,0 +1,11 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Duplicate String",
+  "description": "Copy a string into a newly allocated block of its exact size and return it.",
+  "difficulty": "easy",
+  "language": "c",
+  "skills": [
+    "dynamic_allocation",
+    "strings"
+  ]
+}

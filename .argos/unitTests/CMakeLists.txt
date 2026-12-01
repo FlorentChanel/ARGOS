@@ -50,8 +50,16 @@ foreach(dir ${exercise_dirs})
 
   string(SUBSTRING ${dir} 0 7 exercise_id) # ex_NNNN
   set(test_target ${exercise_id}_TEST)
+  set(sandbox_dir ${EXERCISES_DIR}/${dir})
 
-  add_executable(${test_target} ${dir}/${test_target}.cpp)
+  # The student's .c is compiled as C (not included in the C++ test), so
+  # valid C that C++ rejects, such as malloc without a cast, builds.
+  # Without a working copy, only this target fails to build, at link time.
+  if(EXISTS ${sandbox_dir}/${dir}.c)
+    add_executable(${test_target} ${dir}/${test_target}.cpp ${sandbox_dir}/${dir}.c)
+  else()
+    add_executable(${test_target} ${dir}/${test_target}.cpp)
+  endif()
   target_link_libraries(${test_target} argos_common m GTest::gtest_main)
   # Same binary layout as the former per-exercise CMakeLists (the CLI test
   # runner looks the binaries up under BUILD/<exercise-fullname>/).
@@ -70,7 +78,6 @@ foreach(dir ${exercise_dirs})
   endforeach()
 
   # Sandbox target, only when the student working copy exists.
-  set(sandbox_dir ${EXERCISES_DIR}/${dir})
   if(EXISTS ${sandbox_dir}/main.c)
     # With a header the exercise uses separate compilation; without it, main.c includes the .c
     if(EXISTS ${sandbox_dir}/${dir}.h)

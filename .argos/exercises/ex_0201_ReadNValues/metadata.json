@@ -1,0 +1,10 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Read N Values",
+  "description": "Write a function that allocates an array of n reals and fills it with n measurements read from stdin.",
+  "difficulty": "medium",
+  "language": "c",
+  "skills": [
+    "dynamic_allocation"
+  ]
+}

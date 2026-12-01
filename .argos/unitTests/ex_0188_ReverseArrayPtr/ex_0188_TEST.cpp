@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0188_ReverseArrayPtr/ex_0188_ReverseArrayPtr.c"
+  #include "../../../Exercises/ex_0188_ReverseArrayPtr/ex_0188_ReverseArrayPtr.h"
 }
 
 #include <gtest/gtest.h>

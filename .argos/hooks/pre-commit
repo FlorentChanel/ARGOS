@@ -46,7 +46,7 @@ fi
 
 exercises=$(git diff --cached --name-only \
       | grep '^.argos/exercises/' \
-      | awk -F'/' '{print $3}' \
+      | awk -F'/' 'NF > 3 {print $3}' \
       | sort -u \
       | tr '\n' ',' \
       | sed 's/,$//')

@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0182_StringViaPtr/ex_0182_StringViaPtr.c"
+  #include "../../../Exercises/ex_0182_StringViaPtr/ex_0182_StringViaPtr.h"
 }
 
 #include <gtest/gtest.h>

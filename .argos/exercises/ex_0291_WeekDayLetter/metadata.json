@@ -1,0 +1,11 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Week Day Letter",
+  "description": "Write a function that returns a given letter of the name of a given day of the week, stored in an array of pointers to strings.",
+  "difficulty": "easy",
+  "language": "c",
+  "skills": [
+    "arrays_of_pointers",
+    "strings"
+  ]
+}

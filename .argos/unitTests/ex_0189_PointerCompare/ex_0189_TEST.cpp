@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0189_PointerCompare/ex_0189_PointerCompare.c"
+  #include "../../../Exercises/ex_0189_PointerCompare/ex_0189_PointerCompare.h"
 }
 
 #include <gtest/gtest.h>

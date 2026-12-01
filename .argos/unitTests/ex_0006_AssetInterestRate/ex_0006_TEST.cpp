@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0006_AssetInterestRate/ex_0006_AssetInterestRate.c"
+  #include "../../../Exercises/ex_0006_AssetInterestRate/ex_0006_AssetInterestRate.h"
 }
 
 #include <gtest/gtest.h>

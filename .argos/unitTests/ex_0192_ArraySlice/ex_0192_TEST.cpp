@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0192_ArraySlice/ex_0192_ArraySlice.c"
+  #include "../../../Exercises/ex_0192_ArraySlice/ex_0192_ArraySlice.h"
 }
 
 #include <gtest/gtest.h>

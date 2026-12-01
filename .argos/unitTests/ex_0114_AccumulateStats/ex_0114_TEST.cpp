@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0114_AccumulateStats/ex_0114_AccumulateStats.c"
+  #include "../../../Exercises/ex_0114_AccumulateStats/ex_0114_AccumulateStats.h"
 }
 
 #include <gtest/gtest.h>

@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0184_DerefModify/ex_0184_DerefModify.c"
+  #include "../../../Exercises/ex_0184_DerefModify/ex_0184_DerefModify.h"
 }
 
 #include <gtest/gtest.h>

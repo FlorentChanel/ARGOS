@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0024_PrintArray/ex_0024_PrintArray.c"
+  #include "../../../Exercises/ex_0024_PrintArray/ex_0024_PrintArray.h"
 }
 
 #include <gtest/gtest.h>

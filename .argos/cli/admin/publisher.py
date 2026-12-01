@@ -209,6 +209,7 @@ class Publisher:
                 shutil.copy2(src, bank_dest / name)
 
         self._copy_tree(Path(LEARNING_PATHS_FOLDER_PATH), argos_dir / "learningPaths")
+        self._keep_published_exercises(argos_dir)
         self._copy_tree(Path(HOOKS_FOLDER_PATH), argos_dir / "hooks")
         self._copy_tree(Path(CLI_FOLDER), argos_dir / "cli")
         # Dashboard static assets; data.js is generated locally by 'argos check'.
@@ -232,6 +233,46 @@ class Publisher:
         config = target / ".argos-config.json"
         if not config.exists():
             config.write_text('{\n    "learningPaths": []\n}\n', encoding="utf-8")
+
+    def _keep_published_exercises(self, argos_dir: Path) -> None:
+        """Learning paths list every exercise of the bank, work in progress included: in the
+        target they keep only the published ones, or students would sync exercises that do not
+        exist there. A series left empty is dropped, and a threshold that the remaining
+        exercises can no longer reach is lowered to their total points."""
+        published = {
+            p.name for p in (argos_dir / "exercises").iterdir() if p.is_dir()
+        }
+        for path in sorted((argos_dir / "learningPaths").glob("*.json")):
+            raw = path.read_bytes().decode("utf-8")
+            data = json.loads(raw)
+            if "series" not in data:
+                continue
+            kept_series = []
+            changed = False
+            for serie in data["series"]:
+                kept = [name for name in serie["exercises"] if name in published]
+                dropped = [name for name in serie["exercises"] if name not in published]
+                if not dropped:
+                    kept_series.append(serie)
+                    continue
+                changed = True
+                logger.info(
+                    "%s / %s: not published, left out: %s",
+                    path.stem, serie["name"], ", ".join(dropped),
+                )
+                if not kept:
+                    continue
+                reachable = sum(Exercise(name).points for name in kept)
+                serie["exercises"] = kept
+                serie["pointsToComplete"] = min(serie["pointsToComplete"], reachable)
+                kept_series.append(serie)
+            if not changed:
+                continue
+            data["series"] = kept_series
+            text = json.dumps(data, indent=2, ensure_ascii=False) + "\n"
+            if "\r\n" in raw:
+                text = text.replace("\n", "\r\n")
+            path.write_bytes(text.encode("utf-8"))
 
     def _copy_tree(self, src: Path, dest: Path, extra_ignore: str | None = None) -> None:
         if not src.exists():

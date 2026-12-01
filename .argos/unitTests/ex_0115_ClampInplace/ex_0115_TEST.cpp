@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0115_ClampInplace/ex_0115_ClampInplace.c"
+  #include "../../../Exercises/ex_0115_ClampInplace/ex_0115_ClampInplace.h"
 }
 
 #include <gtest/gtest.h>

@@ -1,0 +1,11 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Bytes Needed",
+  "description": "Write a function that returns the number of bytes to request from malloc to store a given number of double values.",
+  "difficulty": "easy",
+  "language": "c",
+  "skills": [
+    "sizeof",
+    "dynamic_allocation"
+  ]
+}

@@ -176,7 +176,7 @@ class ExerciseBankManager:
 
         exercise_include = ('extern "C"\n'
                         "{\n"
-                        f'  #include "../../../Exercises/{fullname}/{fullname}.c"\n'
+                        f'  #include "../../../Exercises/{fullname}/{fullname}.h"\n'
                         "}\n")
 
         if language == ExerciseLanguage.CPP:

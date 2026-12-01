@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0002_PrintMathCalc/ex_0002_PrintMathCalc.c"
+  #include "../../../Exercises/ex_0002_PrintMathCalc/ex_0002_PrintMathCalc.h"
 }
 
 #include <gtest/gtest.h>

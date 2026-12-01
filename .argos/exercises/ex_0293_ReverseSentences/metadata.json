@@ -1,0 +1,11 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Reverse Sentences",
+  "description": "Reverse the order of an array of sentences in place by swapping its pointers, without copying the strings.",
+  "difficulty": "medium",
+  "language": "c",
+  "skills": [
+    "arrays_of_pointers",
+    "strings"
+  ]
+}

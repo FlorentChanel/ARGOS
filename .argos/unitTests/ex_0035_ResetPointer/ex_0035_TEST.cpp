@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0035_ResetPointer/ex_0035_ResetPointer.c"
+  #include "../../../Exercises/ex_0035_ResetPointer/ex_0035_ResetPointer.h"
 }
 
 #include <gtest/gtest.h>

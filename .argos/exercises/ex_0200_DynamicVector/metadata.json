@@ -1,0 +1,10 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Dynamic Vector",
+  "description": "Write a function that appends an integer to a dynamic vector, growing its malloc-allocated array by doubling its capacity when it is full.",
+  "difficulty": "medium",
+  "language": "c",
+  "skills": [
+    "dynamic_allocation"
+  ]
+}

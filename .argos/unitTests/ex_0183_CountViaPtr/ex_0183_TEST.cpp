@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0183_CountViaPtr/ex_0183_CountViaPtr.c"
+  #include "../../../Exercises/ex_0183_CountViaPtr/ex_0183_CountViaPtr.h"
 }
 
 #include <gtest/gtest.h>

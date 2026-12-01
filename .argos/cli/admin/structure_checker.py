@@ -341,12 +341,28 @@ class StructureChecker:
             ]
 
         content = self._read_text(test_path)
-        if content is not None and f"{name}{extension}" not in content:
+        if content is None:
+            return []
+        # C sources are compiled as C and linked to the test, which includes
+        # only the header; C++ sources are still included by the test.
+        if extension == ".c":
+            if f"{name}.c" in content:
+                return [
+                    StructureIssue(
+                        name,
+                        f"{test_filename} includes the exercise source ({name}.c): "
+                        f"include the header ({name}.h) instead.",
+                    )
+                ]
+            expected = f"{name}.h"
+        else:
+            expected = f"{name}{extension}"
+        if expected not in content:
             return [
                 StructureIssue(
                     name,
-                    f"{test_filename} does not reference the exercise source "
-                    f"({name}{extension}).",
+                    f"{test_filename} does not reference the exercise "
+                    f"({expected}).",
                 )
             ]
         return []

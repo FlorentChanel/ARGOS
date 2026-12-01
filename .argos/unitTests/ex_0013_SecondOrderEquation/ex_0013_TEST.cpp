@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0013_SecondOrderEquation/ex_0013_SecondOrderEquation.c"
+  #include "../../../Exercises/ex_0013_SecondOrderEquation/ex_0013_SecondOrderEquation.h"
 }
 
 #include <gtest/gtest.h>

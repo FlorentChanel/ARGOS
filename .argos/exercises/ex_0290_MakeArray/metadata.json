@@ -1,0 +1,10 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Make Array",
+  "description": "Write a function that allocates an array of n integers holding 1 to n and returns it to the caller.",
+  "difficulty": "easy",
+  "language": "c",
+  "skills": [
+    "dynamic_allocation"
+  ]
+}

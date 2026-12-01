@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0186_FindMaxPtr/ex_0186_FindMaxPtr.c"
+  #include "../../../Exercises/ex_0186_FindMaxPtr/ex_0186_FindMaxPtr.h"
 }
 
 #include <gtest/gtest.h>

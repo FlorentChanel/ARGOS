@@ -1,0 +1,10 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Alloc Matrix Runtime",
+  "description": "Allocate and fill a contiguous matrix of integers whose number of rows and columns are given as parameters.",
+  "difficulty": "easy",
+  "language": "c",
+  "skills": [
+    "dynamic_allocation"
+  ]
+}

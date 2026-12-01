@@ -1,0 +1,10 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Alloc 2D Grid",
+  "description": "Write a function that allocates a 2D grid of characters as an array of rows, every cell holding a given character.",
+  "difficulty": "medium",
+  "language": "c",
+  "skills": [
+    "dynamic_allocation_2d"
+  ]
+}

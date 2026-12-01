@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0033_SwapPtr/ex_0033_SwapPtr.c"
+  #include "../../../Exercises/ex_0033_SwapPtr/ex_0033_SwapPtr.h"
 }
 
 #include <gtest/gtest.h>

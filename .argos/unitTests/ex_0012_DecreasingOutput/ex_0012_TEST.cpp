@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0012_DecreasingOutput/ex_0012_DecreasingOutput.c"
+  #include "../../../Exercises/ex_0012_DecreasingOutput/ex_0012_DecreasingOutput.h"
 }
 
 #include <gtest/gtest.h>

@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0014_CurrencyConverter/ex_0014_CurrencyConverter.c"
+  #include "../../../Exercises/ex_0014_CurrencyConverter/ex_0014_CurrencyConverter.h"
 }
 
 #include <gtest/gtest.h>
